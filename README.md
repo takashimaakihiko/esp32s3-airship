@@ -58,3 +58,16 @@ PC → 中継XIAO → ESP-NOW → ドローン側
 
 - 600mAh 等の小型 LiPo では急激な電流上昇に追いつかずモーターが止まることがあるため、`airship01.ino` 内の `RAMP_STEP` / `RAMP_DELAY` で PWM 変化を緩やかに調整してください。
 - 現状はブロードキャスト送信。ペアリング不要。
+
+## ハード写真 / 3D プリント部品
+
+- `images/` : 実機のハード写真
+- `3Dprint/` : 3Dプリント用のケース STL データ
+
+## 実行ファイル
+
+Windows 用のスタンドアロン GUI 実行ファイルもあります。
+
+- `dist\airship_controller.exe`
+
+Python なしで起動できます。
