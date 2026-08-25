@@ -31,7 +31,7 @@ const int MOTOR_PINS[] = {
 const int PWM_FREQ = 20000;  // 20 kHz
 const int PWM_RES  = 8;      // 8-bit duty: 0..255
 const int RAMP_STEP    = 1;  // per-loop speed change (signed)
-const int RAMP_DELAY   = 20; // ms per ramp step
+const int RAMP_DELAY   = 40; // ms per ramp step
 const int MAX_DUTY     = 255;
 
 // Target / current speed per motor (-255 .. 255)
