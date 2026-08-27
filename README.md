@@ -8,6 +8,8 @@ XIAO ESP32S3 2枚 + DRV8833 2枚で4つのモーターを無線（ESP-NOW）制�
 - `espnow_sender/espnow_sender.ino` : PC側の中継XIAO。USBシリアル → ESP-NOW
 - `controller.py` : Windows PC用 GUI。4本の垂直レバーで各モーターの正転/逆転/速度を操作
 
+![システム構成図](images/SystemOverview.png)
+
 ## 必要なもの
 
 - XIAO ESP32S3 x 2
